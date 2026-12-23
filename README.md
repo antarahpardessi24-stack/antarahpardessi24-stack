@@ -8,7 +8,7 @@
 
 <br/>
 
-<a href="https://www.linkedin.com/in/antarah-pardessi-b0bb773a6/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+<a href="https://www.linkedin.com/in/antarah-pardessi-652a24456/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
 <a href="https://github.com/antarahpardessi24-stack"><img src="https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
 
 </div>
@@ -32,20 +32,20 @@ I'm a **B.Sc. Data Science student at MIT World Peace University**, passionate a
 
 <table>
 <tr>
-<td width="55%">
+<td width="55%" valign="top">
 <a href="https://astrodetect-ai.onrender.com/app/">
 <img src="assets/astrodetect-ai.jpg" alt="AstroDetect AI dashboard" width="100%">
 </a>
 </td>
-<td width="45%">
+<td width="45%" valign="top">
 
-### AstroDetect AI
+### 🌌 [AstroDetect AI](https://github.com/antarahpardessi24-stack/AstroDetect-AI)
 
-An AI-powered astronomical signal analysis platform that investigates stellar light curves from NASA's Kepler and TESS missions to identify potential exoplanet transit signals.
+An astronomical signal analysis platform that investigates stellar light curves from NASA's Kepler and TESS missions to identify potential exoplanet transit signals.
 
 🔭 Light-curve preprocessing and quality assessment.
 
-📊 Interactive astronomical signal visualisation.
+📊 Interactive astronomical visualisation.
 
 🧪 Box Least Squares (BLS) transit detection.
 
@@ -59,14 +59,14 @@ An AI-powered astronomical signal analysis platform that investigates stellar li
 </tr>
 
 <tr>
-<td width="55%">
+<td width="55%" valign="top">
 <a href="https://urban-opportunity-mapper.vercel.app/">
-<img src="assets/urban-opportunity-mapper.jpg" alt="Urban Opportunity Mapper application" width="100%">
+<img src="assets/urban-opportunity-mapper.jpg" alt="Urban Opportunity Mapper dashboard" width="100%">
 </a>
 </td>
-<td width="45%">
+<td width="45%" valign="top">
 
-### Urban Opportunity Mapper
+### 🌍 [Urban Opportunity Mapper](https://github.com/antarahpardessi24-stack/urban-opportunity-mapper)
 
 A geospatial data science application designed to identify underserved urban areas by analysing population, demographics, transportation, businesses and accessibility.
 
@@ -78,7 +78,7 @@ A geospatial data science application designed to identify underserved urban are
 
 **Stack:** Python · GeoPandas · Folium · Plotly · PostgreSQL · PostGIS
 
-[Live ↗](https://urban-opportunity-mapper.vercel.app/) · [Code](https://github.com/antarahpardessi24-stack)
+[Live ↗](https://urban-opportunity-mapper.vercel.app/) · [Code ↗](https://github.com/antarahpardessi24-stack/urban-opportunity-mapper)
 
 </td>
 </tr>
@@ -88,14 +88,14 @@ A geospatial data science application designed to identify underserved urban are
 
 ## 🛠️ Technical Skills
 
-### Programming Languages
+### 🐍 Programming Languages
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![R](https://img.shields.io/badge/R-276DC3?style=for-the-badge&logo=r&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-336791?style=for-the-badge&logo=postgresql&logoColor=white)
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 
-### Data Analysis & Visualisation
+### 📊 Data Analysis & Visualisation
 
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
 ![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
@@ -104,14 +104,14 @@ A geospatial data science application designed to identify underserved urban are
 ![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
 ![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)
 
-### Machine Learning & AI
+### 🧠 Machine Learning & AI
 
 ![Scikit Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)
 ![Machine Learning](https://img.shields.io/badge/Machine_Learning-6C5CE7?style=for-the-badge)
 ![NLP](https://img.shields.io/badge/NLP-8E44AD?style=for-the-badge)
 ![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge)
 
-### Databases & Tools
+### 🗄️ Databases & Tools
 
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
