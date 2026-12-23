@@ -1,6 +1,6 @@
  <div align="center">
 
-# Hi, I'm Antarah Pardessi
+# 👋 Hi, I'm Antarah Pardessi
 
 ### Data Science Student | Machine Learning | AI & Analytics
 
@@ -24,69 +24,53 @@ I'm a **B.Sc. Data Science student at MIT World Peace University**, passionate a
 - Exploring machine learning, predictive modelling and AI.
 - Interested in discovering patterns and insights from complex datasets.
 - Building data-driven applications that solve real-world problems.
-- Working with Python, SQL, data analytics and machine learning technologies.
-- Interested in developing intelligent and scalable technology products.
+- Working with Python, SQL, data analytics and machine learning.
+- Aspiring to develop intelligent and scalable technology products.
 
 ---
 
-## Featured Projects
+## 🚀 Featured Projects
 
 <table>
 <tr>
-<td width="40%" align="center" valign="middle">
-<a href="https://astrodetect-ai.onrender.com/app/">
-<img src="assets/astrodetect-ai.jpg" alt="AstroDetect AI dashboard" width="100%" />
-</a>
-</td>
-<td width="60%" valign="middle">
+<td width="100%" valign="top">
 
-### <a href="https://astrodetect-ai.onrender.com/app/">AstroDetect AI</a>
+### 🌌 AstroDetect AI
 
-**Hackathon Project**
+**🏆 Hackathon Project**
 
 An astronomical signal analysis platform that investigates stellar light curves from NASA's Kepler and TESS missions to identify potential exoplanet transit signals.
 
-- Light-curve preprocessing and quality assessment
-- Interactive astronomical visualisation
-- Box Least Squares (BLS) transit detection
-- Preliminary candidate screening
+**Key Features**
+- 🔭 Light-curve preprocessing and quality assessment
+- 📊 Interactive astronomical visualisation
+- 🧪 Box Least Squares (BLS) transit detection
+- 🛰️ Preliminary candidate screening
 
 **Tech Stack:** Python · FastAPI · Pandas · NumPy · Astropy · JavaScript
 
-<a href="https://astrodetect-ai.onrender.com/app/">
-<img src="https://img.shields.io/badge/LIVE-VISIT_WEBSITE-2ea44f?style=for-the-badge" />
-</a>
-<a href="https://github.com/antarahpardessi24-stack/AstroDetect-AI">
-<img src="https://img.shields.io/badge/CODE-GITHUB-181717?style=for-the-badge&logo=github" />
-</a>
+<a href="https://astrodetect-ai.onrender.com/app/"><img src="https://img.shields.io/badge/LIVE-VISIT%20WEBSITE-2DA44E?style=for-the-badge" /></a>
+<a href="https://github.com/antarahpardessi24-stack/AstroDetect-AI"><img src="https://img.shields.io/badge/CODE-VIEW%20REPOSITORY-24292F?style=for-the-badge&logo=github&logoColor=white" /></a>
 
 </td>
 </tr>
 
 <tr>
-<td width="40%" align="center" valign="middle">
-<a href="https://urban-opportunity-mapper.vercel.app/">
-<img src="assets/urban-opportunity-mapper.jpg" alt="Urban Opportunity Mapper dashboard" width="100%" />
-</a>
-</td>
-<td width="60%" valign="middle">
+<td width="100%" valign="top">
 
-### <a href="https://urban-opportunity-mapper.vercel.app/">Urban Opportunity Mapper</a>
+### 🌍 Urban Opportunity Mapper
 
 A geospatial data science application designed to identify underserved urban areas by analysing population, demographics, transportation, businesses and accessibility.
 
+**Key Features**
 - Geospatial data analysis
 - Location-based opportunity mapping
 - Accessibility and infrastructure insights
 
 **Tech Stack:** Python · GeoPandas · Folium · Plotly · PostgreSQL · PostGIS
 
-<a href="https://urban-opportunity-mapper.vercel.app/">
-<img src="https://img.shields.io/badge/LIVE-VISIT_WEBSITE-2ea44f?style=for-the-badge" />
-</a>
-<a href="YOUR_URBAN_PROJECT_GITHUB_REPOSITORY_URL">
-<img src="https://img.shields.io/badge/CODE-GITHUB-181717?style=for-the-badge&logo=github" />
-</a>
+<a href="https://urban-opportunity-mapper.vercel.app/"><img src="https://img.shields.io/badge/LIVE-VISIT%20WEBSITE-2DA44E?style=for-the-badge" /></a>
+<a href="YOUR_URBAN_PROJECT_GITHUB_REPOSITORY_URL"><img src="https://img.shields.io/badge/CODE-VIEW%20REPOSITORY-24292F?style=for-the-badge&logo=github&logoColor=white" /></a>
 
 </td>
 </tr>
@@ -94,7 +78,7 @@ A geospatial data science application designed to identify underserved urban are
 
 ---
 
-## Technical Skills
+## 🛠️ Technical Skills
 
 <div align="center">
 
@@ -102,23 +86,22 @@ A geospatial data science application designed to identify underserved urban are
 
 <img src="https://skillicons.dev/icons?i=python,r,java" />
 
-**Data Analysis & Visualization**
+**Data Science & Machine Learning**
 
-<img src="https://skillicons.dev/icons?i=pandas,numpy" />
-<img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge" />
-<img src="https://img.shields.io/badge/Seaborn-4C72B0?style=for-the-badge" />
-<img src="https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" />
-<img src="https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white" />
-
-**Machine Learning & AI**
-
+<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" />
+<img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" />
 <img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" />
 <img src="https://img.shields.io/badge/NLP-8E44AD?style=for-the-badge" />
-<img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge" />
 
-**Databases & Development Tools**
+**Visualization & Databases**
 
-<img src="https://skillicons.dev/icons?i=postgres,mysql,git,github,vscode,jupyter,fastapi" />
+<img src="https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" />
+<img src="https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white" />
+<img src="https://skillicons.dev/icons?i=postgres,mysql" />
+
+**Development Tools**
+
+<img src="https://skillicons.dev/icons?i=git,github,vscode,fastapi" />
 
 </div>
 
@@ -139,7 +122,7 @@ A geospatial data science application designed to identify underserved urban are
 
 ---
 
-## GitHub Analytics
+## 📊 GitHub Analytics
 
 <div align="center">
 
@@ -158,7 +141,7 @@ A geospatial data science application designed to identify underserved urban are
 <br/>
 
 <a href="https://github.com/antarahpardessi24-stack?tab=repositories">
-<img src="https://img.shields.io/badge/EXPLORE-ALL_REPOSITORIES-181717?style=for-the-badge&logo=github" />
+<img src="https://img.shields.io/badge/EXPLORE-ALL%20REPOSITORIES-181717?style=for-the-badge&logo=github&logoColor=white" />
 </a>
 
 </div>
