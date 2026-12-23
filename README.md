@@ -49,12 +49,10 @@ An astronomical signal analysis platform that investigates stellar light curves 
 
 **Tech Stack:** Python · FastAPI · Pandas · NumPy · Astropy · JavaScript
 
-<a href="https://astrodetect-ai.onrender.com/app/"><img src="https://img.shields.io/badge/LIVE-VISIT%20WEBSITE-2DA44E?style=for-the-badge" /></a>
-<a href="https://github.com/antarahpardessi24-stack/AstroDetect-AI"><img src="https://img.shields.io/badge/CODE-VIEW%20REPOSITORY-24292F?style=for-the-badge&logo=github&logoColor=white" /></a>
+[Live ↗](https://astrodetect-ai.onrender.com/app/) · [Code](https://github.com/antarahpardessi24-stack/AstroDetect-AI)
 
 </td>
 </tr>
-
 <tr>
 <td width="100%" valign="top">
 
@@ -69,8 +67,7 @@ A geospatial data science application designed to identify underserved urban are
 
 **Tech Stack:** Python · GeoPandas · Folium · Plotly · PostgreSQL · PostGIS
 
-<a href="https://urban-opportunity-mapper.vercel.app/"><img src="https://img.shields.io/badge/LIVE-VISIT%20WEBSITE-2DA44E?style=for-the-badge" /></a>
-<a href="YOUR_URBAN_PROJECT_GITHUB_REPOSITORY_URL"><img src="https://img.shields.io/badge/CODE-VIEW%20REPOSITORY-24292F?style=for-the-badge&logo=github&logoColor=white" /></a>
+[Live ↗](https://urban-opportunity-mapper.vercel.app/) · [Code](https://github.com/antarahpardessi24-stack/urban-opportunity-mapper)
 
 </td>
 </tr>
