@@ -47,7 +47,7 @@ Tech Stack: React · Vite · Python · FastAPI · Google Gemini API · PostgreSQ
 
 ---
 
-### 🌌 [AstroDetect AI](https://astrodetect-ai.onrender.com/app/)
+### 🌌 [AstroDetect AI](https://astrodetect-ai-frontend.vercel.app/)
 
 **🏆 Hackathon Project**
 
@@ -61,7 +61,7 @@ An astronomical signal analysis platform that investigates stellar light curves 
 
 **Tech Stack:** Python · FastAPI · Pandas · NumPy · Astropy · JavaScript
 
-[Live Application ↗](https://astrodetect-ai.onrender.com/app/) · [Source Code ↗](https://github.com/antarahpardessi24-stack/AstroDetect-AI)
+[Live Application ↗](https://astrodetect-ai-frontend.vercel.app/) · [Source Code ↗](https://github.com/antarahpardessi24-stack/AstroDetect-AI)
 
 ---
 
