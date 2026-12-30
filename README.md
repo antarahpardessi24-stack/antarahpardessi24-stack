@@ -33,19 +33,13 @@ An AI-assisted project communication platform that helps freelancers transform u
 
 Key Features
 
-🤖 AI-powered project requirement analysis
-
-🔍 Ambiguity and contradiction detection
-
-✅ Evidence-based requirement verification
-
-💬 Intelligent clarification question generation
-
-📝 Editable project briefs and deliverables checklist
-
-🗓️ Project calendar and deadline reminders
-
-🌐 Public workspace with no mandatory login or registration
+- 🤖 AI-powered project requirement analysis
+- 🔍 Ambiguity and contradiction detection
+- ✅ Evidence-based requirement verification
+- 💬 Intelligent clarification question generation
+- 📝 Editable project briefs and deliverables checklist
+- 🗓️ Project calendar and deadline reminders
+- 🌐 Public workspace with no mandatory login or registration
 
 Tech Stack: React · Vite · Python · FastAPI · Google Gemini API · PostgreSQL · SQLAlchemy
 
