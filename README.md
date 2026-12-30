@@ -25,22 +25,29 @@ I'm a **B.Sc. Data Science student at MIT World Peace University**, passionate a
 
 ### 🌐 [ClaritySync](https://clarity-sync-six.vercel.app/)
 
-**🏆 Hackathon Project**
+**🏆 Hackathon Project
 
-**AI-Powered Client–Freelancer Collaboration Platform**
+AI-Powered Client–Freelancer Collaboration Platform
 
 An AI-assisted project communication platform that helps freelancers transform unstructured client requests into clear project requirements, identify expectation gaps, generate clarification questions and create structured project briefs.
 
-**Key Features**
-- 🤖 AI-powered project requirement analysis
-- 🔍 Ambiguity and contradiction detection
-- ✅ Evidence-based requirement verification
-- 💬 Intelligent clarification question generation
-- 📝 Editable project briefs and deliverables checklist
-- 📅 Project calendar and deadline reminders
-- 🔐 Secure freelancer authentication and personal dashboard
+Key Features
 
-**Tech Stack:** React · Vite · Python · FastAPI · Google Gemini API · PostgreSQL · SQLAlchemy · JWT
+🤖 AI-powered project requirement analysis
+
+🔍 Ambiguity and contradiction detection
+
+✅ Evidence-based requirement verification
+
+💬 Intelligent clarification question generation
+
+📝 Editable project briefs and deliverables checklist
+
+🗓️ Project calendar and deadline reminders
+
+🌐 Public workspace with no mandatory login or registration
+
+Tech Stack: React · Vite · Python · FastAPI · Google Gemini API · PostgreSQL · SQLAlchemy
 
 [Live Application ↗](https://clarity-sync-six.vercel.app/) · [Source Code ↗](https://github.com/antarahpardessi24-stack/ClaritySync)
 
