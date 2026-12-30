@@ -35,6 +35,32 @@ I'm a **B.Sc. Data Science student at MIT World Peace University**, passionate a
 <tr>
 <td width="100%" valign="top">
 
+ ```html
+<tr>
+<td width="100%" valign="top">
+
+### 🌐 <a href="https://clarity-sync-six.vercel.app/">ClaritySync</a>
+
+**AI-Powered Client–Freelancer Collaboration Platform**
+
+An AI-assisted platform that helps freelancers transform unstructured client requests into clear project requirements, identify expectation gaps, generate clarification questions and create structured project briefs.
+
+**Key Features**
+- 🤖 AI-powered project requirement analysis
+- 🔍 Ambiguity and contradiction detection
+- ✅ Evidence-based requirement verification
+- 💬 Intelligent clarification question generation
+- 📝 Editable project briefs and deliverables checklist
+- 📅 Project calendar and deadline reminders
+
+**Tech Stack:** React · Vite · Python · FastAPI · Google Gemini API · PostgreSQL · SQLAlchemy
+
+[Live ↗](https://clarity-sync-six.vercel.app/) · [Code](https://github.com/antarahpardessi24-stack/ClaritySync)
+
+</td>
+</tr>
+```
+
 ### 🌌 AstroDetect AI
 
 **🏆 Hackathon Project**
